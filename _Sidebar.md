@@ -1,7 +1,10 @@
 Readit Home
 ---------
-[Readit Server](https://github.com/read-it/ReadIt-Server/wiki)
+#Readit server
+[ReadEAT](https://github.com/read-it/ReadIt-Server/wiki)
 -------------
-[Readit ERD](https://github.com/read-it/ReadIt-Server/wiki/2.1.-ERD)
+#Readit ERD
+[ERD model](https://github.com/read-it/ReadIt-Server/wiki/2.1.-ERD)
 --------------
-[Readit login Api]()
+#Readit API
+[Readit login]()
