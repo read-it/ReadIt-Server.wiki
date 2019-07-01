@@ -1,6 +1,6 @@
 ### Welcome to the ReadIt-Server wiki!
 
-* 로그인
+[1.1 ReadEAT 소개 (team. Readit server)]()
 * 회원가입
 * 로그아웃
 * 비밀번호변경
