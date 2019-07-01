@@ -16,6 +16,6 @@
 
 [카테고리](https://github.com/read-it/ReadIt-Server/wiki/3.3.-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)
 
-[컨텐츠](https://github.com/read-it/ReadIt-Server/wiki/3.4.-컨텐츠-설정)
+[콘텐츠](https://github.com/read-it/ReadIt-Server/wiki/3.4.-콘텐츠-설정)
 
 [마이페이지](https://github.com/read-it/ReadIt-Server/wiki/3.5.-마이페이지)
