@@ -1,4 +1,4 @@
-# Welcome to the ReadIt-Server wiki!
+### Welcome to the ReadIt-Server wiki!
 
 * 로그인
 * 회원가입
