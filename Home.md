@@ -3,4 +3,7 @@
 * [1.1. ReadEAT 소개 (team. Readit server)](https://github.com/read-it/ReadIt-Server/wiki/1.1.-ReadEAT-(team-Readit-server))
 * [2.1. ERD Model](https://github.com/read-it/ReadIt-Server/wiki/2.1.-ERD)
 * [3.1. 로그인](https://github.com/read-it/ReadIt-Server/wiki/3.1.-ERD)
-* 비밀번호변경
+* [3.2. 보관소]()
+* [3.3. 카테고리]()
+* [3.4. 컨텐츠]()
+* [3.5. 마이페이지]()
