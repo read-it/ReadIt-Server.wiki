@@ -1,1 +1,0 @@
-3.4.4 콘텐츠 카테고리 변경 https://github.com/read-it/ReadIt-Server/wiki/3.4.4-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%80%EA%B2%BD
