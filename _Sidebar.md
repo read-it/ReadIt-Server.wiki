@@ -1,4 +1,4 @@
-#[Readit Home](https://github.com/read-it/ReadIt-Server/wiki)
+# [Readit Home](https://github.com/read-it/ReadIt-Server/wiki)
 ---------
 ## Readit server
 
