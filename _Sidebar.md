@@ -1,5 +1,5 @@
 # [Readit Home](https://github.com/read-it/ReadIt-Server/wiki)
----------
+
 ## Readit server
 
 [ReadEAT](https://github.com/read-it/ReadIt-Server/wiki/1.1.-ReadEAT-(team-Readit-server))
