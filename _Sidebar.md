@@ -1,14 +1,14 @@
-[Readit Home](https://github.com/read-it/ReadIt-Server/wiki)
+#[Readit Home](https://github.com/read-it/ReadIt-Server/wiki)
 ---------
-# Readit server
+## Readit server
 
 [ReadEAT](https://github.com/read-it/ReadIt-Server/wiki/1.1.-ReadEAT-(team-Readit-server))
 
-# Readit ERD
+## Readit ERD
 
 [ERD model](https://github.com/read-it/ReadIt-Server/wiki/2.1.-ERD)
 
-# Readit API
+## Readit API
 
 [로그인](https://github.com/read-it/ReadIt-Server/wiki/3.1.-로그인)
 
@@ -20,6 +20,6 @@
 
 [마이페이지](https://github.com/read-it/ReadIt-Server/wiki/3.5.-마이페이지)
 
-# Readit Response
+## Readit Response
 
 [공통 오류 Response](https://github.com/read-it/ReadIt-Server/wiki/4.1.-%EA%B3%B5%ED%86%B5-%EC%98%A4%EB%A5%98--Response)
