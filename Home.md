@@ -10,5 +10,5 @@
 * [4.1. 공통 오류 Response](https://github.com/read-it/ReadIt-Server/wiki/4.1.-%EA%B3%B5%ED%86%B5-%EC%98%A4%EB%A5%98--Response)
 
 ```
-# BASEURL: 13.209.125.140:3000
+ BASEURL: 13.209.125.140:3000
 ```
